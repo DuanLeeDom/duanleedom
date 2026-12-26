@@ -1,236 +1,105 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=10000&color=49FF68&center=true&vCenter=true&width=400&lines=Sej%C3%A1+bem-vindo(a)!" />
-</h1>
+<p align="center"><b>🇺🇸 English</b> &nbsp;|&nbsp; <a href="https://github.com/DuanLeeDom/duanleedom/blob/main/README.pt-BR.md">🇧🇷 Português</a> &nbsp;|&nbsp; <a href="https://github.com/DuanLeeDom/duanleedom/blob/main/README.es.md">🇪🇸 Español</a></p>
 
-## Informações públicas
+<h1 align="center">Hi, I'm Duan Lee Dom 👋</h1>
+<p align="center"><b>Software Developer • Video Editor • Creative Technologist</b></p>
+<p align="center">Building practical tools where code, design and audiovisual creation come together.</p>
 
-Meu nome é Duan Lee Dom da Silva, também conhecido como Duan. Sou um jovem de 19 anos, cheio de paixão por tecnologia e criatividade. Sou um profissional multifacetado, com habilidades em edição de vídeos, produção musical, design gráfico e programação. Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas (ADS)** na [FATEC](https://www.cps.sp.gov.br/fatecs/fatec-braganca-paulista-jornalista-omair-fagundes-de-oliveira/), onde aprimoro meus conhecimentos em desenvolvimento de software, algoritmos e linguagens de programação como Pascal e Python.
+---
 
-Desde 2018, venho explorando a criação de conteúdo na internet, unindo criatividade e habilidades técnicas para produzir vídeos impactantes e músicas originais. Além disso, tive a oportunidade de trabalhar como trainee na [STS Software](https://stsinfo.com.br/), onde aprofundei meu entendimento sobre o ambiente de desenvolvimento de software e fortaleci minhas habilidades em programação e bancos de dados.
+## About me
 
-Minha paixão pela tecnologia me levou a estudar ferramentas como **MySQL**, **Excel** e algoritmos, enquanto busco expandir meu conhecimento tanto no **front end** quanto no **back end**.
+I build software and visual content, bringing together programming, video editing, design and music. My focus is turning repetitive creative work into practical tools, with attention to both how they work and how they look.
 
-## Informações detalhadas
+- 💻 **Development:** desktop applications, automation and web (front end and back end)
+- 🎬 **Video:** editing for YouTube channels, creating content since 2018
+- 🎵 **Creative work:** original music production and graphic design
+- 🏢 **Industry experience:** software development trainee at [STS Software](https://stsinfo.com.br/)
 
-* **Nome**: Duan Lee Dom da Silva  
-* **Idade**: 19  
-* **Residência**: Bragança Paulista - SP, Brasil  
-* **Tecnologias**: Pascal - MySQL - HTML - CSS - JavaScript - PHP - Front end e Back end  
-* **Estudando**: Desenvolvimento de software, algoritmos e design  
-* **Educação**: Cursando Análise e Desenvolvimento de Sistemas (ADS)  
-* **Experiência profissional**: Trainee na STS Software  
+---
 
-## Curiosidades sobre mim
+## Technologies and tools
 
-* Tenho 6 anos de experiência na edição de vídeos e imagens, utilizando criatividade e técnica para dar vida a projetos visuais;  
-* Sou produtor musical há 4 anos, criando músicas originais e compartilhando-as em plataformas como YouTube e SoundCloud;  
-* Minha jornada no mundo da programação começou aos 13 anos de idade, e desde então, venho explorando novas tecnologias e me desafiando constantemente;  
-* Gosto de unir minha paixão pela tecnologia com habilidades criativas, como design gráfico e storytelling, para entregar projetos inovadores e impactantes;  
-* Estou sempre em busca de aprender algo novo, seja sobre programação, música ou edição, pois acredito que o aprendizado é a chave para a evolução pessoal e profissional.  
+### Languages and databases
 
-<h2 align="center">Minhas Redes Sociais</h2>
+<p align="center">
+<img alt="Pascal" src="https://img.shields.io/badge/Pascal-2C2D72?style=for-the-badge" />
+<img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white" />
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" />
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+</p>
 
-<div align="center">
-    <a target='_blank' href="https://linkedin.com/in/duanleedom">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-    </a>
-    <a target='_blank' href="https://www.facebook.com/duanleedom">
-        <img src="https://img.shields.io/badge/Facebook-0866ff?style=for-the-badge&logo=facebook&logoColor=white">
-    </a>
-    <a target='_blank' href="https://instagram.com/duan_lee_dom">
-        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-    </a>
-    <a target='_blank' href="https://x.com/duanleedom">
-        <img src="https://img.shields.io/badge/X / Twitter-181818?style=for-the-badge&logo=x&logoColor=white">
-    </a>
-    <a target='_blank' href="https://www.youtube.com/@leetechcode">
-        <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
-    </a>
-    <a target='_blank' href="https://www.twitch.tv/duan_lee_dom">
-        <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white">
-    </a>
-    <a target='_blank' href="https://soundcloud.com/duan-lee-dom">
-        <img src="https://img.shields.io/badge/SoundCloud-FF7200?style=for-the-badge&logo=soundcloud&logoColor=white">
-    </a>
-</div>
+### Development
 
-<h2 align="center">🖥️ Linguagens Familiarizadas</h2>
+<p align="center">
+<img alt="Lazarus" src="https://img.shields.io/badge/Lazarus-1F4E79?style=for-the-badge&logo=lazarus&logoColor=white" />
+<img alt="Delphi" src="https://img.shields.io/badge/Delphi-E62431?style=for-the-badge&logo=delphi&logoColor=white" />
+<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" />
+<img alt="Visual Studio" src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge" />
+<img alt="DBeaver" src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
+<img alt="HeidiSQL" src="https://img.shields.io/badge/HeidiSQL-3A7D34?style=for-the-badge" />
+<img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-<table align="center"">
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/ca4891de-4606-4d8c-a185-2d5c049cfd2b" width="48" alt="Pascal" /><br/><br/>
-      <b>Pascal</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" alt="Java" /><br/><br/>
-      <b>Java</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="48" alt="PHP" /><br/><br/>
-      <b>PHP</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" alt="JavaScript" /><br/><br/>
-      <b>JavaScript</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" alt="Python" /><br/><br/>
-      <b>Python</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" alt="HTML5" /><br/><br/>
-      <b>HTML5</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" alt="CSS3" /><br/><br/>
-      <b>CSS3</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" alt="MySQL" /><br/><br/>
-      <b>MySQL</b>
-    </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" width="48" alt="MariaDB" /><br/><br/>
-      <b>MariaDB</b>
-    </td>
-  </tr>
-</table>
+### Video, design and audio
 
-<h2 align="center">🛠️ Ferramentas Familiarizadas</h2>
+<p align="center">
+<img alt="DaVinci Resolve" src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" />
+<img alt="Premiere Pro" src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=for-the-badge" />
+<img alt="Vegas Pro" src="https://img.shields.io/badge/Vegas%20Pro-1A1A1A?style=for-the-badge&logo=vegas&logoColor=white" />
+<img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" />
+<img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge" />
+<img alt="GIMP" src="https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white" />
+<img alt="Inkscape" src="https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=inkscape&logoColor=white" />
+<img alt="FL Studio" src="https://img.shields.io/badge/FL%20Studio-F5821F?style=for-the-badge" />
+<img alt="LMMS" src="https://img.shields.io/badge/LMMS-10B146?style=for-the-badge&logo=lmms&logoColor=white" />
+</p>
 
-<table align="center">
-<tr>
-  <td align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" alt="VScode logo" /><br/><br/>
-    <b>VS Code</b>
-  </td>
-  <td align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="48" alt="Visual Studio" /><br/><br/>
-    <b>Visual Studio</b>
-  </td>
-  <td align="center">
-    <img src="https://d2ohlsp9gwqc7h.cloudfront.net/images/logos/delphi-logo-128.webp" width="48" alt="Delphi logo" /><br/><br/>
-    <b>Delphi</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Lazarus_Logo_%28new%29.png" width="48" alt="Lazarus logo" /><br/><br/>
-    <b>Lazarus</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/HeidiSQL_logo_image.png" width="48" alt="HeidiSQL logo" /><br/><br/>
-    <b>HeidiSQL</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DBeaver_logo.svg/2048px-DBeaver_logo.svg.png" width="48" alt="DBeaver logo" /><br/><br/>
-    <b>DBeaver</b>
-  </td>
-        
-</tr>
-</table>
+### Operating systems
 
-<h2 align="center">💻 Sistemas Operacionais Familiarizados</h2>
+<p align="center">
+<img alt="Windows" src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge" />
+<img alt="macOS" src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
+<img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+<img alt="Arch Linux" src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
+<img alt="Pop!_OS" src="https://img.shields.io/badge/Pop%21_OS-48B9C7?style=for-the-badge&logo=popos&logoColor=white" />
+<img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
+</p>
 
-<table align="center">
-<tr>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Windows_10x_Icon.png" width="48" alt="Windows" /><br/><br/>
-    <b>Windows</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Finder_Icon_macOS_Big_Sur.png/960px-Finder_Icon_macOS_Big_Sur.png" width="48" alt="macOS" /><br/><br/>
-    <b>macOS</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Ubuntu-logo-no-wordmark-solid-o-2022.svg" width="48" alt="Ubuntu" /><br/><br/>
-    <b>Ubuntu</b>
-  </td>
-  <td align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" width="48" alt="Arch" /><br/><br/>
-    <b>Arch</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Pop%21_OS_Icon.svg" width="48" alt="Pop_OS" /><br/><br/>
-    <b>Pop!_OS</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Cib-proxmox_%28CoreUI_Icons_v1.0.0%29.svg/2048px-Cib-proxmox_%28CoreUI_Icons_v1.0.0%29.svg.png" width="48" alt="Proxmox" /><br/><br/>
-    <b>Proxmox</b>
-  </td>
-</tr>
-</table>
+---
 
-<h2 align="center">🎞️ Edição de Vídeo, Imagem e Música Familiarizados</h2>
+## GitHub activity
 
-<table align="center">
-<tr>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/DaVinci_Resolve_Studio.png" width="48" alt="DaVinci Resolve" /><br/><br/>
-    <b>DaVinci Resolve</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/2101px-Adobe_Premiere_Pro_CC_icon.svg.png" width="48" alt="Premiere Pro" /><br/><br/>
-    <b>Premiere Pro</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vegas_Pro_21_logo.svg/2048px-Vegas_Pro_21_logo.svg.png" width="48" alt="Vegas" /><br/><br/>
-    <b>Vegas</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/2503px-Blender_logo_no_text.svg.png" width="48" alt="Blender" /><br/><br/>
-    <b>Blender</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png" width="48" alt="Photoshop" /><br/><br/>
-    <b>Photoshop</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/The_GIMP_icon_-_gnome.svg/2048px-The_GIMP_icon_-_gnome.svg.png" width="48" alt="GIMP" /><br/><br/>
-    <b>GIMP</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Inkscape_logo_%282-colour%29.svg/2048px-Inkscape_logo_%282-colour%29.svg.png" width="48" alt="Inkscape" /><br/><br/>
-    <b>Inkscape</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/LMMS_logo_v1.2.2.png" width="48" alt="LMMS" /><br/><br/>
-    <b>LMMS</b>
-  </td>
-  <td align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/pt/7/7e/Fl_studio_logo.png" width="48" alt="FL Studio" /><br/><br/>
-    <b>FL Studio</b>
-  </td>
-</tr>
-</table>
+<p align="center">
+  <img height="180" alt="Top languages" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=duanleedom&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10" />
+  <img height="180" alt="GitHub streak" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=duanleedom&theme=react&border_radius=10" />
+</p>
 
-<div align="center">
-  <h2>🐍 Minhas Contribuições 🐍</h2>
-  <br>
-  <img alt="cobra comendo minhas contribuições" src="https://github.com/DuanLeeDom/duanleedom/blob/output/github-snake.svg" />
-  <br/><br/><br/>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DuanLeeDom/duanleedom/output/github-snake-dark.svg" />
+    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/DuanLeeDom/duanleedom/output/github-snake.svg" />
+  </picture>
+</p>
 
-<h2 align="center">⚡ Minhas Estatísticas ⚡</h2>
-<br>
-<div align="center">
-  <div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
-    <img 
-      width="300" 
-      src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=duanleedom&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" 
-      alt="Linguagens mais usadas" 
-    />
-    <img 
-      width="445" 
-      src="https://github-readme-stats-salesp07.vercel.app/api?username=duanleedom&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" 
-      alt="Estatísticas gerais do GitHub" 
-    />
-    <img 
-      width="445" 
-      src="https://github-readme-streak-stats-salesp07.vercel.app/?user=duanleedom&count_private=true&theme=react&border_radius=10" 
-      alt="Estatísticas de sequência de commits" 
-    />
-  </div>
-</div>
+---
 
-<br/><br/>
+## Let's connect
 
+<p align="center">Open to collaborations in software, automation and audiovisual projects.</p>
+
+<p align="center">
+<a href="https://linkedin.com/in/duanleedom"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" /></a>
+<a href="https://www.youtube.com/@leetechcode"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<a href="https://instagram.com/duan_lee_dom"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://x.com/duanleedom"><img alt="X" src="https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://www.twitch.tv/duan_lee_dom"><img alt="Twitch" src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
+<a href="https://soundcloud.com/duan-lee-dom"><img alt="SoundCloud" src="https://img.shields.io/badge/SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white" /></a>
+<a href="https://www.facebook.com/duanleedom"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+</p>
